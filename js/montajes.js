@@ -22,14 +22,14 @@ const MONTAJES = [
     { n: 12, patm: 93.9, tSala: 22 },
 ];
 
-// Jeringas: capacidad, división y mililitros iniciales del nivel guiado / libre
+// Jeringas (a 2 px por mm): capacidad, división, mililitros iniciales y medidas del dibujo
 const JERINGAS = {
-    60: { cap: 60, div: 1,   inicio: 40, pxMl: 4,  numeros: 10 },
-    20: { cap: 20, div: 0.5, inicio: 15, pxMl: 12, numeros: 5 },
+    60: { cap: 60, div: 1,   num: 10, inicio: 30, pxml: 3.6, diam: 60 },
+    20: { cap: 20, div: 0.5, num: 5,  inicio: 15, pxml: 6.4, diam: 44 },
 };
 
 // Manómetros: escala, división y si marcan la presión absoluta o la relativa
 const MANOMETROS = {
-    absoluto: { min: 0,    max: 200, div: 2, numeros: 20, absoluto: true },
-    relativo: { min: -100, max: 100, div: 2, numeros: 20, absoluto: false },
+    absoluto: { min: 0,    max: 200, div: 2, num: 20, absoluto: true,  sub: 'ABSOLUTA' },
+    relativo: { min: -100, max: 100, div: 2, num: 20, absoluto: false, sub: 'RELATIVA' },
 };
