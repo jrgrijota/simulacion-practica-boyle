@@ -540,6 +540,10 @@ function prepararPuntero() {
         if (arrastre.que === 'embolo') E.V = clamp((q.x - arrastre.dx) / jer().pxml, 0.4, E.cap + 3);
         else moverOjo(q.x - arrastre.dx, true);
     });
+    // En el móvil, el dedo sobre el émbolo o el ojo arrastra la pieza y no desplaza la página (fuera del material, sí)
+    const sinDesplazar = e => { if (arrastre || (e.target.closest && e.target.closest('[data-que="embolo"], [data-que="ojo"]'))) e.preventDefault(); };
+    svg.addEventListener('touchstart', sinDesplazar, { passive: false });
+    svg.addEventListener('touchmove', sinDesplazar, { passive: false });
     const fin = e => { if (arrastre && e.pointerId === arrastre.id) soltarArrastre(); };
     svg.addEventListener('pointerup', fin);
     svg.addEventListener('pointercancel', fin);

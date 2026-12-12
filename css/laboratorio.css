@@ -377,3 +377,5 @@ body.movil .tactil-fila.dos .seg { display: flex; }
 body.movil .tactil-fila.dos .seg button { flex: 1; }
 .cuaderno .pie { flex-wrap: nowrap; }
 .cuaderno .pie .bot + .bot { margin-left: -2px; }
+/* Al arrastrar el émbolo o el ojo con el dedo, la página no se desplaza; fuera del material, sí */
+#lienzo [data-que="embolo"], #lienzo [data-que="embolo"] *, #lienzo [data-que="ojo"], #lienzo [data-que="ojo"] * { touch-action: none; }
