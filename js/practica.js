@@ -366,7 +366,7 @@ function dibujarBanco() {
     K.defs(svg);
     LAB.fondoDisolucion(svg, { placas: [
         { x: 118, texto: i18n.t('Manómetro') + ' · ' + m.div + ' kPa' }, { x: 300, texto: i18n.t('Llave') },
-        { x: 500, texto: i18n.t('Jeringa') + ' ' + j.cap + ' mL · ' + i18n.num(j.div) + ' mL' }, { x: 790, texto: i18n.t('Vista ampliada') + ' ×5' }] });
+        { x: 500, texto: i18n.t('Jeringa') + ' ' + j.cap + ' mL · ' + i18n.num(j.div) + ' mL' }, { x: 790, texto: i18n.t('Vista ampliada') + ' · 5' }] });
     K.barometro(svg, { x: 762, y: 84, lectura: mt.patm.toFixed(1).replace('.', ','), temp: i18n.num(mt.tSala, 1) + ' °C', rotulo: i18n.t('BARÓMETRO'), nota: i18n.t('presión de la sala') + ' · d = ' + i18n.num(0.1, 1) + ' kPa' });
 
     // manómetro en su pie, tubo de silicona que cuelga hasta la llave
@@ -414,7 +414,7 @@ function dibujarLupa() {
     capa.lupa.innerHTML = '';
     K.lupa(capa.lupa, {
         x: LUPA.x, y: LUPA.y, r: LUPA.r, reticula: E.lupa === 'jeringa' ? 'v' : null, fondo: E.lupa === 'jeringa' ? '#eef2f5' : '#f6f8f9',
-        titulo: i18n.t('VISTA AMPLIADA') + ' ×5',
+        titulo: i18n.t('VISTA AMPLIADA') + ' · 5',
         contenido: c => {
             capa.lupaCont = K.g(c);
             if (E.lupa === 'manometro') capa.esferaZ = K.esferaManometro(capa.lupaCont, 0, 0, Object.assign({ r: 88 / .86, z: LUPA.z, valor: E.pAguja }, m, { sub: i18n.t(m.sub) }));
