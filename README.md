@@ -77,7 +77,7 @@ Parámetros de la dirección, para repartir la práctica:
 | `?jeringa=20` | En el nivel libre, empieza con la jeringa de 20 mL |
 | `?manometro=relativo` | En el nivel libre, empieza con el manómetro relativo y el barómetro |
 
-La interfaz está en español. Los diccionarios de inglés, catalán, euskera, gallego y valenciano son los de la versión anterior y están pendientes de actualizar: `?lang=en`, `?lang=ca`, `?lang=eu` o `?lang=gl` (diccionarios en `js/i18n-*.js`).
+La interfaz está en español. Los diccionarios de inglés, catalán, euskera, gallego, valenciano y portugués son los de la versión anterior y están pendientes de actualizar: `?lang=en`, `?lang=ca`, `?lang=eu` o `?lang=gl` (diccionarios en `js/i18n-*.js`).
 
 ## Estructura
 
