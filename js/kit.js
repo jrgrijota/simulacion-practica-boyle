@@ -112,7 +112,7 @@
     el('circle', { cx: 0, cy: 0, r: R + .6, fill: 'none', stroke: '#3a4650', 'stroke-width': 1.8 }, L);
     el('path', { d: 'M' + (-R * .78) + ' ' + (-R * .5) + ' A' + (R - 9) + ' ' + (R - 9) + ' 0 0 1 ' + (-R * .2) + ' ' + (-R + 12), fill: 'none', stroke: '#fff', 'stroke-width': 3.5, opacity: .8, 'stroke-linecap': 'round' }, L);
     el('path', { d: 'M' + (R * .62) + ' ' + (R * .68) + ' A' + (R - 9) + ' ' + (R - 9) + ' 0 0 1 ' + (R * .36) + ' ' + (R * .85), fill: 'none', stroke: '#fff', 'stroke-width': 2, opacity: .5, 'stroke-linecap': 'round' }, L);
-    txt(L, 0, -R - 18, o.titulo || 'VISTA AMPLIADA · 5', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, 'letter-spacing': 1.5 });
+    txt(L, 0, -R - 18, o.titulo || 'VISTA AMPLIADA 5x', { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, 'letter-spacing': 1.5 });
     return L;
   };
   // Recuadro de lo que amplía la lupa y sus dos líneas guía
