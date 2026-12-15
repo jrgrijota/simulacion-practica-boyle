@@ -77,7 +77,7 @@ Parámetros de la dirección, para repartir la práctica:
 | `?jeringa=20` | En el nivel libre, empieza con la jeringa de 20 mL |
 | `?manometro=relativo` | En el nivel libre, empieza con el manómetro relativo y el barómetro |
 
-La interfaz está en español. Los diccionarios de inglés, catalán, euskera, gallego, valenciano y portugués son los de la versión anterior y están pendientes de actualizar: `?lang=en`, `?lang=ca`, `?lang=eu` o `?lang=gl` (diccionarios en `js/i18n-*.js`).
+La interfaz está en español y traducida a inglés, catalán, valenciano, euskera, gallego y portugués de Brasil: `?lang=en`, `?lang=ca`, `?lang=va`, `?lang=eu`, `?lang=gl` o `?lang=pt` (diccionarios en `js/i18n-*.js`). Al cambiar un texto de la interfaz hay que traducirlo en los seis.
 
 ## Estructura
 
@@ -90,4 +90,4 @@ La interfaz está en español. Los diccionarios de inglés, catalán, euskera, g
 | `js/fondo.js` | Pared alicatada, encimera y mueble (biblioteca de materiales) |
 | `js/practica.js` | Estado, física del aire, paralaje, gestos, teclado y tamaño |
 | `js/cuaderno.js` | Guion, cuaderno, comprobaciones del técnico, gráfica y CSV |
-| `js/i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js` | Idioma de la interfaz |
+| `js/i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js`, `js/i18n-va.js`, `js/i18n-pt.js` | Idioma de la interfaz |

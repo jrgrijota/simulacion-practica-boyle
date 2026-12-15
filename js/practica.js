@@ -367,7 +367,7 @@ function dibujarBanco() {
     LAB.fondoDisolucion(svg, { placas: [
         { x: 118, texto: i18n.t('Manómetro') + ' · ' + m.div + ' kPa' }, { x: 300, texto: i18n.t('Llave') },
         { x: 500, texto: i18n.t('Jeringa') + ' ' + j.cap + ' mL · ' + i18n.num(j.div) + ' mL' }, { x: 790, texto: i18n.t('Vista ampliada') + ' · 5' }] });
-    K.barometro(svg, { x: 762, y: 84, lectura: mt.patm.toFixed(1).replace('.', ','), temp: i18n.num(mt.tSala, 1) + ' °C', rotulo: i18n.t('BARÓMETRO'), nota: i18n.t('presión de la sala') + ' · d = ' + i18n.num(0.1, 1) + ' kPa' });
+    K.barometro(svg, { x: 762, y: 84, lectura: mt.patm.toFixed(1).replace('.', ',') /* la pantalla dibuja la coma como punto decimal */, temp: i18n.num(mt.tSala, 1) + ' °C', rotulo: i18n.t('BARÓMETRO'), nota: i18n.t('presión de la sala') + ' · d = ' + i18n.num(0.1, 1) + ' kPa' });
 
     // manómetro en su pie, tubo de silicona que cuelga hasta la llave
     const man = K.manometro(svg, Object.assign({ x: MAN.x, y: MAN.y, r: MAN.r, valor: E.pAguja }, m, { sub: i18n.t(m.sub) }));

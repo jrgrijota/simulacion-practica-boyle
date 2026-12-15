@@ -105,7 +105,8 @@ function renderGuion() {
 // Solo el número (la unidad está en la cabecera). Los miles, con espacio, con punto o sin nada; los decimales, con coma o punto.
 function leerNumero(texto) {
     let s = String(texto).trim().replace('−', '-').replace(/\s+/g, '');
-    if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, '');
+    if (i18n.lang === 'en' && /^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) s = s.replace(/,/g, '');   // 4,052 en inglés
+    else if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, '');
     s = s.replace(',', '.');
     return /^-?\d*\.?\d+$/.test(s) ? parseFloat(s) : null;
 }
