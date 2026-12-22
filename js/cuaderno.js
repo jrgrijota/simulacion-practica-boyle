@@ -340,7 +340,7 @@ function exportarCSV() {
     const sep = i18n.lang === 'en' ? ',' : ';';
     const filas = [[i18n.t('Montaje'), i18n.t('Curso'), i18n.t('N.º'), 'V (mL)', 'P (kPa)', 'P·V (kPa·mL)']];
     const v = k => CU.ok[k] ? i18n.num(CU.val[k]) : '';
-    OBJETIVOS.forEach((_, k) => { const i = k + 1; filas.push([E.montaje.n, E.curso === 'bach' ? i18n.t('Bachillerato') : 'ESO', i, v('v' + i), v('p' + i), v('pv' + i)]); });
+    OBJETIVOS.forEach((_, k) => { const i = k + 1; filas.push([E.montaje.n, E.curso === 'bach' ? i18n.t('Bachillerato') : i18n.t('ESO'), i, v('v' + i), v('p' + i), v('pv' + i)]); });
     if (CU.ok.pred) filas.push([E.montaje.n, '', i18n.t('Predicción'), VOL_PREDICCION, v('pred'), '']);
     const texto = '﻿' + filas.map(f => f.map(c => `"${String(c).replace(/"/g, '""')}"`).join(sep)).join('\r\n');
     const a = document.createElement('a');
