@@ -84,10 +84,21 @@ La interfaz está en español y traducida a inglés, catalán, valenciano, euske
 | Archivo | Contenido |
 |---|---|
 | `index.html` | Cabecera, banco, guion, cuaderno y diálogos |
-| `css/laboratorio.css` | Hoja común de las prácticas de laboratorio y añadidos de esta |
+| `css/practica.css` | Añadidos de esta práctica a la hoja común (ver «Piezas comunes») |
 | `js/montajes.js` | Los 12 montajes, las jeringas y los manómetros |
-| `js/kit.js` | Material dibujado en SVG: manómetro, jeringa, llave, carril, tubo, barómetro, lupa, gráfica |
+| (almacén) `laboratorio/kit.js` | Material dibujado en SVG: manómetro, jeringa, llave, carril, tubo, barómetro, lupa, gráfica |
 | `js/fondo.js` | Pared alicatada, encimera y mueble (biblioteca de materiales) |
 | `js/practica.js` | Estado, física del aire, paralaje, gestos, teclado y tamaño |
 | `js/cuaderno.js` | Guion, cuaderno, comprobaciones del técnico, gráfica y CSV |
-| `js/i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js`, `js/i18n-va.js`, `js/i18n-pt.js` | Idioma de la interfaz |
+| (almacén) `i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js`, `js/i18n-va.js`, `js/i18n-pt.js` | Idioma de la interfaz |
+
+## Piezas comunes (almacén)
+
+Estas piezas no tienen copia en este repo: se cargan del almacén común [simulacion-comun](https://github.com/jrgrijota/simulacion-comun), así un arreglo se hace una sola vez para todas las prácticas.
+
+- `laboratorio/laboratorio.css`: hoja común de las prácticas. Después va `css/practica.css` (los añadidos de esta práctica) y, la última, `laboratorio/laboratorio-horizontal.css` (móvil girado).
+- `laboratorio/kit.js`: material común dibujado en SVG (degradados, lupa, manómetros, jeringa, llaves, placa, termómetro, gráfica…), cuando la práctica lo usa.
+- `laboratorio/material/*.js`: piezas de la biblioteca de material de laboratorio, cuando la práctica las usa.
+- `i18n.js` (motor de idiomas) y `estadisticas.js`.
+
+Todas en `https://simulaciencia.es/simulacion-comun/v1/`.
