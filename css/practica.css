@@ -1,0 +1,79 @@
+/* Ley de Boyle-Mariotte: añadidos a la hoja común de las prácticas.
+   La hoja común está en el almacén (https://simulaciencia.es/simulacion-comun/v1/laboratorio/laboratorio.css)
+   y se carga antes; laboratorio-horizontal.css (móvil girado) se carga después. */
+/* ============================================================
+   Ley de Boyle-Mariotte: añadidos a la hoja común de las prácticas
+   ============================================================ */
+#mandos-llave { left: 300px; }
+#mandos-embolo { left: 500px; }
+#mandos-lupa { left: 790px; }
+#lienzo .mirar { cursor: zoom-in; }
+#lienzo .coger[data-que="embolo"], #lienzo .coger[data-que="ojo"] { cursor: ew-resize; }
+/* El banco es un laboratorio con luz: en los temas oscuros solo se atenúa */
+body[data-tema="oscuro"] #lienzo svg { filter: brightness(.74) contrast(1.06); }
+body[data-tema="contraste"] #lienzo svg { filter: contrast(1.18); }
+/* Tabla de medidas */
+.t3 .caja { width: 64px; height: 24px; }
+.t3 td { padding-top: 2px; padding-bottom: 2px; }
+.t3 td.calc { background: none; }
+.t3 td .caja.hecha { font-weight: 650; }
+.t3 tr.act td:first-child { color: var(--toque); }
+.nota-bach { margin: 0; padding: 6px 14px; color: var(--suave); border-bottom: 1px solid var(--linea-fina); }
+.proc.plegada { padding-top: 6px; }
+.plegar { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 7px 14px; border: 0; border-bottom: 1px solid var(--linea-fina); background: var(--hecha); color: var(--texto); font: inherit; text-align: left; cursor: pointer; }
+.plegar span::before { content: "▸ "; color: var(--toque); }
+.plegar[aria-expanded="true"] span::before { content: "▾ "; }
+.plegar b { color: var(--tinta); font-weight: 650; white-space: nowrap; }
+.plegar:hover span { color: var(--toque); }
+/* Miniatura de la gráfica en el cuaderno */
+.mini { margin: 6px 14px 0; position: relative; }
+.mini svg { display: block; width: 100%; height: auto; }
+.mini .bot { position: absolute; left: 46px; top: 12px; height: 26px; padding: 0 8px; }
+.mini.baja { margin-top: 4px; }
+.mini.baja svg { max-height: 118px; }
+/* Predicción y pregunta final */
+.fila-pred { display: flex; align-items: center; gap: 8px; padding: 6px 14px; border-top: 1px solid var(--linea-fina); border-bottom: 1px solid var(--linea-fina); }
+.fila-pred label { flex: 1; font-weight: 650; color: var(--tinta); }
+.fila-pred .caja { width: 72px; height: 26px; }
+.fila-pred span { color: var(--suave); }
+.pregunta { padding: 6px 14px 8px; display: grid; gap: 5px; }
+.pregunta p { margin: 0 0 1px; color: var(--tinta); }
+.pregunta .op { text-align: left; font: inherit; line-height: 1.25; padding: 5px 10px; border: 1.5px solid var(--linea); border-radius: 8px; background: var(--blanco); color: var(--texto); cursor: pointer; }
+.pregunta .op:hover:not(:disabled) { border-color: var(--toque); }
+.pregunta .op.bien { border-color: var(--bien); background: var(--bien-fondo); color: var(--bien-texto); font-weight: 650; }
+.pregunta .op.mal { border-color: var(--ojo); background: var(--ojo-fondo); color: var(--ojo-texto); }
+.pregunta .op:disabled { cursor: default; opacity: 1; }
+.pregunta .op:disabled:not(.bien) { color: var(--suave); }
+.cuaderno .res { margin-bottom: 10px; }
+.cuaderno .res b { font-size: inherit; }
+/* Gráfica ampliada: una hoja de papel milimetrado sobre el banco */
+dialog.sobre { width: min(782px, 96vw); background: var(--papel); color: var(--texto); border: 1px solid var(--linea); border-radius: 14px; box-shadow: 0 18px 50px rgba(15,30,45,.35), 0 2px 6px rgba(15,30,45,.2); padding: 14px 16px 12px; }
+dialog.sobre::backdrop { background: rgba(20,32,43,.42); }
+.sobre h3 { margin: 0; font-size: 15px; letter-spacing: 1.3px; text-transform: uppercase; color: var(--tinta); }
+.sobre .cabs { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.sobre .esp, .pie2 .esp { flex: 1; }
+.sobre svg { display: block; width: 100%; height: auto; background: #fff; border-radius: 6px; }
+.sobre .pie2 { display: flex; align-items: center; gap: 12px; margin-top: 8px; color: var(--suave); flex-wrap: wrap; }
+.sobre .pie2 b { color: var(--tinta); }
+.sobre .bot:disabled { opacity: .45; cursor: default; }
+.sobre .traza { stroke-dasharray: 1; stroke-dashoffset: 1; animation: traza 1.1s ease-out forwards; }
+@keyframes traza { to { stroke-dashoffset: 0; } }
+/* Nivel libre y menú */
+#nota-escalas, #nota-escalas-menu { color: var(--tinta); }
+.menu .menu-nota[hidden] { display: none; }
+/* Móvil */
+.tactil .rot { font-weight: 650; color: var(--tinta); align-self: center; }
+body.movil .tactil-fila { align-items: center; }
+body.movil .t3 .caja { width: 100%; min-width: 54px; }
+body.movil .sobre .cabs h3 { width: 100%; }
+body.movil .mini.baja svg { max-height: none; }
+body.movil .pregunta .op { padding: 8px 10px; }
+body.movil .titulo-lupa { display: none; }
+body.movil #btn-pantalla { display: none; }
+body.movil .tactil-fila.dos { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; }
+body.movil .tactil-fila.dos .seg { display: flex; }
+body.movil .tactil-fila.dos .seg button { flex: 1; }
+.cuaderno .pie { flex-wrap: nowrap; }
+.cuaderno .pie .bot + .bot { margin-left: -2px; }
+/* Al arrastrar el émbolo o el ojo con el dedo, la página no se desplaza; fuera del material, sí */
+#lienzo [data-que="embolo"], #lienzo [data-que="embolo"] *, #lienzo [data-que="ojo"], #lienzo [data-que="ojo"] * { touch-action: none; }
