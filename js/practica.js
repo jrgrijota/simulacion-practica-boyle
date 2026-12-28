@@ -3,7 +3,7 @@
 //  Ley de Boyle-Mariotte · práctica de laboratorio
 //  Aire encerrado en una jeringa, unida por una llave de tres
 //  vías a un manómetro de aguja con banda de espejo. Estado,
-//  física y manejo del banco. El material se dibuja con js/kit.js
+//  física y manejo del banco. El material se dibuja con el kit del almacén común (laboratorio/kit.js)
 //  (2 px = 1 mm) y el guion y el cuaderno están en cuaderno.js.
 //
 //  Criterio: nada de ruido oculto. Cada error tiene una causa que
